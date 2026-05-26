@@ -1,3 +1,0 @@
-mimikatz
-/etc/shadow
-reverse_shell
